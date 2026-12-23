@@ -33,7 +33,7 @@ secrets.xml
 Thumbs.db
 
 # Google Services (Optional: uncomment if you want to keep your API keys private)
-google-services.json
+app/google-services.json
 
 # Claude
 .claude/
